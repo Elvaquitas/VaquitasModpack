@@ -391,11 +391,27 @@
                       "type":  "MOD"
                   },
                   {
+                      "name":  "customlights-neoforge-1.21.1-1.0.2.jar",
+                      "path":  "mods/",
+                      "size":  464997,
+                      "sha1":  "47b305de53fe566c8c9a9c5ccf10137d663b191d",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/customlights-neoforge-1.21.1-1.0.2.jar",
+                      "type":  "MOD"
+                  },
+                  {
                       "name":  "CustomPlayerModels-1.21-0.6.27a.jar",
                       "path":  "mods/",
                       "size":  2793136,
                       "sha1":  "34d57efcc56c043f89c61f169944d7b95c11f504",
                       "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/CustomPlayerModels-1.21-0.6.27a.jar",
+                      "type":  "MOD"
+                  },
+                  {
+                      "name":  "customskyboxes-neoforge-mc1.21.1-1.0.4.jar",
+                      "path":  "mods/",
+                      "size":  301375,
+                      "sha1":  "78db38d0a89ab6718fd2ad6ce20e8d526a4ab0d3",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/customskyboxes-neoforge-mc1.21.1-1.0.4.jar",
                       "type":  "MOD"
                   },
                   {
@@ -567,11 +583,19 @@
                       "type":  "MOD"
                   },
                   {
-                      "name":  "vacasafio-1.5.8 beta-neoforge-1.21.1.jar",
+                      "name":  "vacasafio-1.0 beta-neoforge-1.21.1.jar",
                       "path":  "mods/",
-                      "size":  130896828,
-                      "sha1":  "f67eac62869ac98fc2fd957178c33bf5970ad6b5",
-                      "url":  "https://api.github.com/repos/Elvaquitas/VaquitasModpack/releases/assets/645937795",
+                      "size":  115000808,
+                      "sha1":  "21988e848a955e452be07ad618139285ab0d4f6b",
+                      "url":  "https://api.github.com/repos/Elvaquitas/VaquitasModpack/releases/assets/768443426",
+                      "type":  "MOD"
+                  },
+                  {
+                      "name":  "voicechat-neoforge-1.21.1-2.6.22.jar",
+                      "path":  "mods/",
+                      "size":  4918442,
+                      "sha1":  "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/voicechat-neoforge-1.21.1-2.6.22.jar",
                       "type":  "MOD"
                   },
                   {
@@ -588,6 +612,30 @@
                       "size":  14201,
                       "sha1":  "46bc78a39cc81f1d06adc2a2a420a9e2c601ecdc",
                       "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/voice_to_sculk-1.0.0b.jar",
+                      "type":  "MOD"
+                  },
+                  {
+                      "name":  "watermedia-3.0.1.jar",
+                      "path":  "mods/",
+                      "size":  3331207,
+                      "sha1":  "2547e8cb1f3352267b1cb667aeec42754dbdf101",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/watermedia-3.0.1.jar",
+                      "type":  "MOD"
+                  },
+                  {
+                      "name":  "watermedia_binaries-3.0.1.jar",
+                      "path":  "mods/",
+                      "size":  152313121,
+                      "sha1":  "f9b55e50abeb36eea847a3cb448637d621cd9979",
+                      "url":  "https://api.github.com/repos/Elvaquitas/VaquitasModpack/releases/assets/768444092",
+                      "type":  "MOD"
+                  },
+                  {
+                      "name":  "worldedit-mod-7.3.8.jar",
+                      "path":  "mods/",
+                      "size":  6222854,
+                      "sha1":  "924fe181a29bd66be6783f6d589968ab0ee02250",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/worldedit-mod-7.3.8.jar",
                       "type":  "MOD"
                   },
                   {
