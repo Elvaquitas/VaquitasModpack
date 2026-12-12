@@ -423,11 +423,27 @@
                       "type":  "MOD"
                   },
                   {
+                      "name":  "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+                      "path":  "mods/",
+                      "size":  220193,
+                      "sha1":  "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+                      "type":  "MOD"
+                  },
+                  {
                       "name":  "Essential_1-5-2_neoforge_1-21-1.jar",
                       "path":  "mods/",
                       "size":  51488563,
                       "sha1":  "b0b1463405bdf5020a3617f7810740ba5af6cfd1",
                       "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/Essential_1-5-2_neoforge_1-21-1.jar",
+                      "type":  "MOD"
+                  },
+                  {
+                      "name":  "ferritecore-7.0.3-neoforge.jar",
+                      "path":  "mods/",
+                      "size":  121559,
+                      "sha1":  "9563692efb708b6b568df27a01ec52f6311928ef",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/ferritecore-7.0.3-neoforge.jar",
                       "type":  "MOD"
                   },
                   {
@@ -444,6 +460,14 @@
                       "size":  634531,
                       "sha1":  "5cfe835472a5c5457ae9ac192d9d7b317454d5ac",
                       "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/geckolib-neoforge-1.21.1-4.9.3.jar",
+                      "type":  "MOD"
+                  },
+                  {
+                      "name":  "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+                      "path":  "mods/",
+                      "size":  368896,
+                      "sha1":  "f991166f7c82b493481c876e3c83c9fac4159671",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
                       "type":  "MOD"
                   },
                   {
@@ -476,6 +500,22 @@
                       "size":  1864746,
                       "sha1":  "cfbeca890b281fec20a5c94d6673effb37127129",
                       "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/immersive_portals-6.0.7-all.jar",
+                      "type":  "MOD"
+                  },
+                  {
+                      "name":  "lithium-neoforge-0.15.4+mc1.21.1.jar",
+                      "path":  "mods/",
+                      "size":  774220,
+                      "sha1":  "97212e45c963730bbfc7c44780df99317814c21b",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+                      "type":  "MOD"
+                  },
+                  {
+                      "name":  "modernfix-neoforge-5.28.0-mc1.21.1.jar",
+                      "path":  "mods/",
+                      "size":  643128,
+                      "sha1":  "394ceee6751bb4139972337828d6b2fb61272a85",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/modernfix-neoforge-5.28.0-mc1.21.1.jar",
                       "type":  "MOD"
                   },
                   {
@@ -585,9 +625,9 @@
                   {
                       "name":  "vacasafio-1.0 beta-neoforge-1.21.1.jar",
                       "path":  "mods/",
-                      "size":  144004551,
-                      "sha1":  "f1ab21e9e10c3fcb80d8bc10ba59a0694d7f0506",
-                      "url":  "https://api.github.com/repos/Elvaquitas/VaquitasModpack/releases/assets/836879006",
+                      "size":  148219649,
+                      "sha1":  "989f52ea272e39164b72b7199d1a15deac1746d3",
+                      "url":  "https://api.github.com/repos/Elvaquitas/VaquitasModpack/releases/assets/871408452",
                       "type":  "MOD"
                   },
                   {
