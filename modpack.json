@@ -495,14 +495,6 @@
                       "type":  "MOD"
                   },
                   {
-                      "name":  "immersive_portals-6.0.7-all.jar",
-                      "path":  "mods/",
-                      "size":  1864746,
-                      "sha1":  "cfbeca890b281fec20a5c94d6673effb37127129",
-                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/immersive_portals-6.0.7-all.jar",
-                      "type":  "MOD"
-                  },
-                  {
                       "name":  "lithium-neoforge-0.15.4+mc1.21.1.jar",
                       "path":  "mods/",
                       "size":  774220,
@@ -628,6 +620,14 @@
                       "size":  216864125,
                       "sha1":  "f8bf0a726700f6929563d386e21aa64d27ba7190",
                       "url":  "https://api.github.com/repos/Elvaquitas/VaquitasModpack/releases/assets/966859027",
+                      "type":  "MOD"
+                  },
+                  {
+                      "name":  "vacasafio_carga.jar",
+                      "path":  "mods/",
+                      "size":  7748535,
+                      "sha1":  "4d079a66ff45ac8b737a9bab1935e285989f4fae",
+                      "url":  "https://raw.githubusercontent.com/Elvaquitas/VaquitasModpack/main/mods/vacasafio_carga.jar",
                       "type":  "MOD"
                   },
                   {
